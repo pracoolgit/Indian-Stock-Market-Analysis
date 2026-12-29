@@ -1,0 +1,36 @@
+# Indian Stock Market Analysis
+
+## Project Overview
+This project focuses on analyzing Indian stock market data using Python, MySQL, and Power BI. The objective is to explore stock price movements, trading volumes, daily returns, monthly performance, and moving averages to identify useful trends and patterns.
+
+## Objectives
+- Analyze historical stock market data.
+- Understand stock price movements and trends.
+- Calculate daily and monthly stock returns.
+- Analyze trading volume and market activity.
+- Calculate 20-day and 50-day moving averages.
+- Build an interactive Power BI dashboard.
+
+## Tools & Technologies
+- **Python:** Pandas, NumPy, Matplotlib
+- **Database:** MySQL
+- **Data Visualization:** Power BI
+- **Development Environment:** Jupyter Notebook, VS Code, MySQL Workbench
+
+## Project Workflow
+
+1. **Data Collection:** Load the stock market dataset.
+2. **Data Cleaning:** Handle missing values and prepare the dataset using Python.
+3. **Exploratory Data Analysis:** Analyze stock prices, returns, and trading volumes.
+4. **Feature Engineering:** Calculate daily returns, monthly returns, MA_20, and MA_50.
+5. **SQL Analysis:** Use MySQL queries to analyze stock performance and trading activity.
+6. **Dashboard Development:** Create interactive visualizations using Power BI.
+
+## Key Analysis & Visualizations
+
+The Power BI dashboard includes:
+
+- Stock Closing Price Trend
+- Daily Return Analysis
+- Moving Average Analysis (MA_20 vs MA_50)
+- Trading Volume
