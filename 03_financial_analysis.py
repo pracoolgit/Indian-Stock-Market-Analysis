@@ -85,7 +85,7 @@ df.to_csv(
 monthly["YearMonth"] = monthly["YearMonth"].astype(str)
 
 monthly.to_csv(
-    "cleaned_data/monthly_stock_returns.csv",
+    "cleaned_data/02_monthly_stock_returns.csv",
     index=False
 )
 
@@ -112,7 +112,7 @@ plt.grid(True)
 
 plt.tight_layout()
 
-plt.savefig("cleaned_data/adan iports_stock_trend.png")
+plt.savefig("cleaned_data/07_adan iports_stock_trend.png")
 plt.show()
 
 
@@ -132,7 +132,7 @@ plt.ylabel("Frequency")
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/daily_returns_distribution.png")
+plt.savefig("cleaned_data/05_daily_returns_distribution.png")
 
 plt.show()
 
@@ -153,7 +153,7 @@ plt.ylabel("Frequency")
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/daily_returns_distribution.png")
+plt.savefig("cleaned_data/05_daily_returns_distribution.png")
 
 plt.show()
 
@@ -180,7 +180,7 @@ plt.ylabel("Frequency")
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/daily_returns_distribution.png")
+plt.savefig("cleaned_data/05_daily_returns_distribution.png")
 plt.show()
 
 
@@ -202,5 +202,5 @@ plt.legend()
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/adaniports_moving_average.png")
+plt.savefig("cleaned_data/06_adaniports_moving_average.png")
 plt.show()
