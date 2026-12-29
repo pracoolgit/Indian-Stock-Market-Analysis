@@ -46,5 +46,5 @@ The Power BI dashboard includes:
 7. [daily_returns_distribution.png](s06_daily_returns_distribution.png)
 8. [adaniports_moving_average.png](s07_adaniports_moving_average.png)
 9. [adan iports_stock_trend.png](s08_adan%20iports_stock_trend.png)
-10. [Screenshot 2026-12-29 154231.png](Screenshot%202026-12-29%20154231.png)
+10. [dashboard.png](dashboard.png)
 11. [Indian stock market analayis.pbix](s09_Indian%20stock%20market%20analayis.pbix)
