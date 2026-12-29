@@ -132,7 +132,7 @@ plt.ylabel("Frequency")
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/s05_daily_returns_distribution.png")
+plt.savefig("cleaned_data/s06_daily_returns_distribution.png")
 
 plt.show()
 
@@ -153,7 +153,7 @@ plt.ylabel("Frequency")
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/s05_daily_returns_distribution.png")
+plt.savefig("cleaned_data/s06_daily_returns_distribution.png")
 
 plt.show()
 
@@ -180,7 +180,7 @@ plt.ylabel("Frequency")
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/s05_daily_returns_distribution.png")
+plt.savefig("cleaned_data/s06_daily_returns_distribution.png")
 plt.show()
 
 
@@ -202,5 +202,5 @@ plt.legend()
 plt.grid(True)
 plt.tight_layout()
 
-plt.savefig("cleaned_data/s06_adaniports_moving_average.png")
+plt.savefig("cleaned_data/s07_adaniports_moving_average.png")
 plt.show()
