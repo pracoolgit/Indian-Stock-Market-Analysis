@@ -42,7 +42,7 @@ The Power BI dashboard includes:
 3. [monthly_stock_returns.csv](s02_monthly_stock_returns.csv)
 4. [financial_analysis.py](s03_financial_analysis.py)
 5. [check_dataset.py](s04_check_dataset.py)
-6. [sql_script of stock.sql](s05_sql%20script%20of%20stock.sql)
+6. [sql_script of stock.sql](s05_sql_script%20of%20stock.sql)
 7. [daily_returns_distribution.png](s06_daily_returns_distribution.png)
 8. [adaniports_moving_average.png](s07_adaniports_moving_average.png)
 9. [adan iports_stock_trend.png](s08_adan%20iports_stock_trend.png)
