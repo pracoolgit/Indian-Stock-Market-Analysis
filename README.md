@@ -34,3 +34,15 @@ The Power BI dashboard includes:
 - Daily Return Analysis
 - Moving Average Analysis (MA_20 vs MA_50)
 - Trading Volume
+
+## Repository files
+
+1. [README.md](README.md)
+2. [archive.zip](archive.zip)
+3. [monthly_stock_returns.csv](monthly_stock_returns.csv)
+4. [financial_analysis.py](financial_analysis.py)
+5. [check_dataset.py](check_dataset.py)
+6. [daily_returns_distribution.png](daily_returns_distribution.png)
+7. [adaniports_moving_average.png](adaniports_moving_average.png)
+8. [adan iports_stock_trend.png](adan%20iports_stock_trend.png)
+9. [Indian stock market analayis.pbix](Indian%20stock%20market%20analayis.pbix)
